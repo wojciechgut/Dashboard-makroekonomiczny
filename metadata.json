@@ -1,0 +1,6 @@
+{
+  "name": "Analiza Wskaźników — Wykresy CSV i Excel",
+  "description": "Statyczna aplikacja webowa do lokalnego wczytywania plików CSV, XLS i XLSX oraz wizualizacji dwóch wskaźników na wykresach liniowych z filtrem lat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
